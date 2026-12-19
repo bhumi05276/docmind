@@ -1,0 +1,9 @@
+
+[
+  {"question": "Which planet is the hottest and why?", "keywords": ["venus", "carbon dioxide"]},
+  {"question": "What is the largest moon in the solar system?", "keywords": ["ganymede"]},
+  {"question": "Why was Pluto reclassified?", "keywords": ["cleared"]},
+  {"question": "How long does sunlight take to reach Earth?", "keywords": ["8 minutes"]},
+  {"question": "Which moon may have an ocean under its ice?", "keywords": ["europa"]},
+  {"question": "What is the tallest volcano in the solar system?", "keywords": ["olympus mons"]}
+]

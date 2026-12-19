@@ -1,0 +1,5 @@
+Retrieval-Augmented Generation (RAG) combines a retriever with a language model. The retriever finds relevant passages from a knowledge base, and the language model uses them to write a grounded answer. RAG reduces hallucinations because answers are based on supplied documents.
+
+Chunking splits long documents into smaller pieces before embedding. Overlap between chunks helps keep sentences that fall on a boundary from losing their context.
+
+Embeddings are numeric vectors that capture the meaning of text. Similar texts have vectors that are close together, usually measured with cosine similarity. FAISS is a library from Meta for fast similarity search over vectors.
