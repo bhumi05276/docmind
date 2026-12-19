@@ -1,5 +1,8 @@
 # DocMind: RAG Q&A over your own documents
 
+![DocMind answering a question](images/demo.png)
+
+
 Upload PDFs, Markdown or text files, ask questions, and get answers with cited sources.
 Includes an evaluation script that measures retrieval hit rate and answer accuracy.
 
